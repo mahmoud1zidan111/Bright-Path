@@ -1,0 +1,87 @@
+body {
+  font-family: "IBM Plex Sans Arabic", "Inter", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+.material-symbols-outlined {
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+}
+.architectural-gradient {
+  background: linear-gradient(135deg, #00192e 0%, #0b2e4a 100%);
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@theme {
+  --color-primary: #00192e;
+  --color-primary-light: #0b2e4a;
+  --color-secondary: #006874;
+  --color-secondary-light: #60d6e8;
+  --color-accent: #fdbc13;
+  --color-surface: #f7f9fc;
+  --color-on-surface: #191c1e;
+  --color-on-surface-variant: #43474d;
+  --color-outline: #73777e;
+
+  --font-headline: "Manrope", "IBM Plex Sans Arabic", sans-serif;
+  --font-body: "Inter", "IBM Plex Sans Arabic", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-surface text-on-surface;
+    font-family: "IBM Plex Sans Arabic", "Inter", sans-serif;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-headline;
+  }
+}
+
+@layer utilities {
+  .architectural-gradient {
+    background: linear-gradient(135deg, #00192e 0%, #0b2e4a 100%);
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-linear-to-r from-primary to-secondary;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}

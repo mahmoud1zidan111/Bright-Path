@@ -1,0 +1,762 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bright Path Solutions</title>
+    <link rel="icon" href="astss/images/rC3OB (2).jpg" type="image/svg+xml" />
+    <link rel="shortcut icon" href="astss/images/rC3OB (2).jpg" type="image/svg+xml" />
+
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Inter:wght@300;400;600&family=IBM+Plex+Sans+Arabic:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="astss/style/style.css" />
+
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "inverse-on-surface": "#eff1f4",
+              "on-tertiary-fixed": "#261900",
+              "error-container": "#ffdad6",
+              "primary-container": "#0b2e4a",
+              "tertiary-fixed": "#ffdea3",
+              surface: "#f7f9fc",
+              "on-primary-fixed-variant": "#2b4966",
+              "surface-container-highest": "#e0e3e6",
+              "surface-container": "#eceef1",
+              "on-secondary": "#ffffff",
+              "secondary-fixed-dim": "#60d6e8",
+              "on-primary": "#ffffff",
+              "surface-container-low": "#f2f4f7",
+              outline: "#73777e",
+              "secondary-container": "#76eafc",
+              "primary-fixed": "#cfe4ff",
+              "surface-bright": "#f7f9fc",
+              "on-tertiary-container": "#bd8b00",
+              "on-secondary-fixed-variant": "#004f58",
+              "tertiary-container": "#3b2900",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-fixed-dim": "#fdbc13",
+              "inverse-primary": "#abc9ec",
+              "surface-container-high": "#e6e8eb",
+              "primary-fixed-dim": "#abc9ec",
+              "on-surface-variant": "#43474d",
+              error: "#ba1a1a",
+              "surface-tint": "#43617f",
+              "on-surface": "#191c1e",
+              "on-error-container": "#93000a",
+              primary: "#00192e",
+              "on-tertiary": "#ffffff",
+              background: "#f7f9fc",
+              "on-tertiary-fixed-variant": "#5d4200",
+              "outline-variant": "#c3c7ce",
+              secondary: "#006874",
+              "surface-variant": "#e0e3e6",
+              "on-secondary-container": "#006975",
+              "on-background": "#191c1e",
+              "inverse-surface": "#2d3133",
+              "surface-dim": "#d8dadd",
+              "on-primary-fixed": "#001d34",
+              "secondary-fixed": "#97f0ff",
+              "on-primary-container": "#7896b7",
+              tertiary: "#211600",
+              "on-secondary-fixed": "#001f24",
+              accent: "#fdbc13",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              "2xl": "1rem",
+              "3xl": "1.5rem",
+              full: "9999px",
+            },
+            fontFamily: {
+              headline: ["Manrope", "IBM Plex Sans Arabic", "sans-serif"],
+              body: ["Inter", "IBM Plex Sans Arabic", "sans-serif"],
+              label: ["Inter", "IBM Plex Sans Arabic", "sans-serif"],
+              manrope: ["Manrope", "IBM Plex Sans Arabic", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style></style>
+  </head>
+
+  <body class="selection:bg-secondary-light selection:text-primary">
+    <!-- Navigation -->
+    <header
+      id="navbar"
+      class="fixed top-0 w-full z-50 transition-all duration-300"
+    >
+      <nav
+        class="max-w-7xl mx-auto px-6 py-4 flex flex-row-reverse justify-between items-center"
+      >
+        <div class="flex items-center gap-2">
+          <span class="text-2xl font-extrabold tracking-tight text-primary"
+            >Bright Path</span
+          >
+          <div
+            class="w-10 h-10 architectural-gradient rounded-lg flex items-center justify-center shadow-lg"
+          >
+            <img src="astss/images/rC3OB.jpg" alt="" />
+          </div>
+        </div>
+
+        <div class="hidden md:flex flex-row-reverse items-center gap-10">
+          <a
+            href="#home"
+            class="font-bold text-primary hover:text-secondary transition-colors"
+            >الرئيسية</a
+          >
+          <a
+            href="#services"
+            class="font-bold text-primary hover:text-secondary transition-colors"
+            >خدماتنا</a
+          >
+          <a
+            href="#about"
+            class="font-bold text-primary hover:text-secondary transition-colors"
+            >من نحن</a
+          >
+          <a
+            href="#contact"
+            class="font-bold text-primary hover:text-secondary transition-colors"
+            >اتصل بنا</a
+          >
+          <a
+            href="#contact"
+            class="architectural-gradient text-white px-6 py-2.5 rounded-full font-bold shadow-md hover:shadow-xl transition-all hover:scale-105 active:scale-95"
+            >ابدأ الآن</a
+          >
+        </div>
+
+        <button id="mobile-menu-btn" class="md:hidden text-primary p-2">
+          <span class="material-symbols-outlined text-3xl">menu</span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- Mobile Drawer Overlay -->
+    <div
+      id="drawer-overlay"
+      class="fixed inset-0 bg-primary/20 backdrop-blur-sm z-[60] opacity-0 pointer-events-none transition-opacity duration-300"
+    ></div>
+
+    <!-- Mobile Drawer -->
+    <aside
+      id="mobile-drawer"
+      class="fixed top-0 right-[-100%] h-full w-4/5 max-w-sm bg-white z-[70] shadow-2xl transition-all duration-500 ease-in-out p-8"
+    >
+      <div class="flex justify-between items-center mb-12">
+        <button id="close-drawer" class="text-primary p-2">
+          <span class="material-symbols-outlined text-3xl">close</span>
+        </button>
+        <span class="text-2xl font-black text-primary">Bright Path</span>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <a
+          href="#home"
+          class="drawer-link flex items-center justify-end gap-4 text-xl font-bold text-primary p-4 rounded-2xl hover:bg-surface transition-colors"
+        >
+          الرئيسية <span class="material-symbols-outlined">home</span>
+        </a>
+        <a
+          href="#services"
+          class="drawer-link flex items-center justify-end gap-4 text-xl font-bold text-primary p-4 rounded-2xl hover:bg-surface transition-colors"
+        >
+          خدماتنا <span class="material-symbols-outlined">design_services</span>
+        </a>
+        <a
+          href="#about"
+          class="drawer-link flex items-center justify-end gap-4 text-xl font-bold text-primary p-4 rounded-2xl hover:bg-surface transition-colors"
+        >
+          من نحن <span class="material-symbols-outlined">groups</span>
+        </a>
+        <a
+          href="#contact"
+          class="drawer-link flex items-center justify-end gap-4 text-xl font-bold text-primary p-4 rounded-2xl hover:bg-surface transition-colors"
+        >
+          اتصل بنا
+          <span class="material-symbols-outlined">contact_support</span>
+        </a>
+        <div class="mt-8">
+          <a
+            href="#contact"
+            class="architectural-gradient text-white w-full py-4 rounded-2xl font-bold text-center block shadow-lg"
+            >احجز استشارة مجانية</a
+          >
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <!-- Hero Section -->
+      <section
+        id="home"
+        class="relative min-h-screen flex items-center pt-40 pb-20 overflow-hidden"
+      >
+        <div class="absolute inset-0 z-0">
+          <div
+            class="absolute top-0 right-0 w-1/2 h-1/2 bg-secondary/5 rounded-full blur-[120px]"
+          ></div>
+          <div
+            class="absolute bottom-0 left-0 w-1/2 h-1/2 bg-primary/5 rounded-full blur-[120px]"
+          ></div>
+        </div>
+
+        <div
+          class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center z-10"
+        >
+          <div class="order-2 lg:order-1">
+            <div
+              class="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-4 py-2 rounded-full mb-8 reveal"
+            >
+              <span
+                class="w-2 h-2 bg-secondary rounded-full animate-ping"
+              ></span>
+              <span class="text-xs font-bold uppercase tracking-widest"
+                >مستقبل الأعمال يبدأ هنا</span
+              >
+            </div>
+
+            <h1
+              class="text-5xl lg:text-7xl font-extrabold text-primary mb-8 leading-[1.1] reveal"
+              style="transition-delay: 100ms"
+            >
+              نصنع الوضوح <br />
+              <span class="text-secondary">ليتحقق النمو</span>
+            </h1>
+
+            <p
+              class="text-xl text-on-surface-variant max-w-xl mb-12 leading-relaxed reveal"
+              style="transition-delay: 200ms"
+            >
+              Bright Path هي شريكك الاستراتيجي في رحلة التحول. نقدم استشارات
+              إدارية وحلولاً مبتكرة مصممة خصيصاً لتجاوز تعقيدات السوق اليوم
+              وتحقيق نتائج ملموسة غداً.
+            </p>
+
+            <div
+              class="flex flex-col sm:flex-row gap-5 reveal"
+              style="transition-delay: 300ms"
+            >
+              <a
+                href="#contact"
+                class="architectural-gradient text-white px-10 py-5 rounded-2xl font-bold text-lg shadow-xl hover:shadow-2xl hover:-translate-y-1 transition-all text-center"
+                >ابدأ رحلتك معنا</a
+              >
+              <a
+                href="#services"
+                class="bg-white text-primary border-2 border-primary/10 px-10 py-5 rounded-2xl font-bold text-lg hover:bg-surface transition-all text-center"
+                >اكتشف خدماتنا</a
+              >
+            </div>
+
+            <div
+              class="mt-16 flex items-center gap-8 reveal"
+              style="transition-delay: 400ms"
+            >
+              <div>
+                <p class="text-3xl font-black text-primary">+١٥٠</p>
+                <p class="text-sm text-on-surface-variant">عميل سعيد</p>
+              </div>
+              <div class="w-px h-10 bg-outline/20"></div>
+              <div>
+                <p class="text-3xl font-black text-primary">٩٨٪</p>
+                <p class="text-sm text-on-surface-variant">معدل النجاح</p>
+              </div>
+              <div class="w-px h-10 bg-outline/20"></div>
+              <div>
+                <p class="text-3xl font-black text-primary">+١٠</p>
+                <p class="text-sm text-on-surface-variant">سنوات خبرة</p>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="order-1 lg:order-2 relative reveal"
+            style="transition-delay: 200ms"
+          >
+            <div
+              class="aspect-square relative rounded-[3rem] overflow-hidden shadow-2xl w-84"
+            >
+              <img
+                src="astss/images/photo-1497366216548-37526070297c.avif"
+                class="w-full h-full object-cover"
+              />
+              <div
+                class="absolute inset-0 bg-primary/10 mix-blend-multiply"
+              ></div>
+            </div>
+
+            <!-- Floating Card -->
+            <div
+              class="absolute -bottom-10 -right-10 md:right-10 bg-white p-6 rounded-3xl shadow-2xl border border-surface flex items-center gap-4 max-w-xs animate-bounce-slow"
+            >
+              <div
+                class="w-14 h-14 bg-accent/20 rounded-2xl flex items-center justify-center text-accent"
+              >
+                <span class="material-symbols-outlined text-3xl"
+                  >military_tech</span
+                >
+              </div>
+              <div>
+                <p class="text-sm text-on-surface-variant">حائز على جائزة</p>
+                <p class="font-bold text-primary">أفضل مستشار استراتيجي ٢٠٢٣</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="text-center mb-20">
+            <h2
+              class="text-sm font-black text-secondary uppercase tracking-[0.3em] mb-4 reveal"
+            >
+              خدماتنا
+            </h2>
+            <p
+              class="text-4xl lg:text-5xl font-extrabold text-primary mb-6 reveal"
+            >
+              حلول متكاملة لنمو أعمالك
+            </p>
+            <p class="text-on-surface-variant text-lg max-w-2xl mx-auto reveal">
+              نقدم مجموعة واسعة من الخدمات الاستشارية التي تغطي كافة جوانب العمل
+              المؤسسي لضمان التكامل والتميز.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Service 1 -->
+            <div
+              class="group p-10 rounded-[2.5rem] bg-surface hover:bg-primary transition-all duration-500 reveal"
+              style="transition-delay: 100ms"
+            >
+              <div
+                class="w-16 h-16 bg-primary/5 group-hover:bg-white/10 rounded-2xl flex items-center justify-center mb-8 transition-colors"
+              >
+                <span
+                  class="material-symbols-outlined text-4xl text-primary group-hover:text-accent transition-colors"
+                  >strategy</span
+                >
+              </div>
+              <h3
+                class="text-2xl font-bold text-primary group-hover:text-white mb-4 transition-colors"
+              >
+                التخطيط الاستراتيجي
+              </h3>
+              <p
+                class="text-on-surface-variant group-hover:text-white/70 leading-relaxed transition-colors"
+              >
+                نساعدك في صياغة رؤية واضحة وأهداف قابلة للتحقيق مع خارطة طريق
+                مفصلة للوصول إلى القمة.
+              </p>
+              <a
+                href="#"
+                class="mt-8 inline-flex items-center gap-2 text-secondary group-hover:text-accent font-bold transition-colors"
+              >
+                اقرأ المزيد
+                <span class="material-symbols-outlined">arrow_left</span>
+              </a>
+            </div>
+
+            <!-- Service 2 -->
+            <div
+              class="group p-10 rounded-[2.5rem] bg-surface hover:bg-primary transition-all duration-500 reveal"
+              style="transition-delay: 200ms"
+            >
+              <div
+                class="w-16 h-16 bg-primary/5 group-hover:bg-white/10 rounded-2xl flex items-center justify-center mb-8 transition-colors"
+              >
+                <span
+                  class="material-symbols-outlined text-4xl text-primary group-hover:text-accent transition-colors"
+                  >rocket_launch</span
+                >
+              </div>
+              <h3
+                class="text-2xl font-bold text-primary group-hover:text-white mb-4 transition-colors"
+              >
+                التحول الرقمي
+              </h3>
+              <p
+                class="text-on-surface-variant group-hover:text-white/70 leading-relaxed transition-colors"
+              >
+                تبني أحدث التقنيات لرفع الكفاءة التشغيلية وتحسين تجربة العملاء
+                في العصر الرقمي.
+              </p>
+              <a
+                href="#"
+                class="mt-8 inline-flex items-center gap-2 text-secondary group-hover:text-accent font-bold transition-colors"
+              >
+                اقرأ المزيد
+                <span class="material-symbols-outlined">arrow_left</span>
+              </a>
+            </div>
+
+            <!-- Service 3 -->
+            <div
+              class="group p-10 rounded-[2.5rem] bg-surface hover:bg-primary transition-all duration-500 reveal"
+              style="transition-delay: 300ms"
+            >
+              <div
+                class="w-16 h-16 bg-primary/5 group-hover:bg-white/10 rounded-2xl flex items-center justify-center mb-8 transition-colors"
+              >
+                <span
+                  class="material-symbols-outlined text-4xl text-primary group-hover:text-accent transition-colors"
+                  >payments</span
+                >
+              </div>
+              <h3
+                class="text-2xl font-bold text-primary group-hover:text-white mb-4 transition-colors"
+              >
+                الاستشارات المالية
+              </h3>
+              <p
+                class="text-on-surface-variant group-hover:text-white/70 leading-relaxed transition-colors"
+              >
+                تحليل مالي دقيق وإدارة تدفقات نقدية تضمن الاستقرار المالي
+                والقدرة على التوسع الاستثماري.
+              </p>
+              <a
+                href="#"
+                class="mt-8 inline-flex items-center gap-2 text-secondary group-hover:text-accent font-bold transition-colors"
+              >
+                اقرأ المزيد
+                <span class="material-symbols-outlined">arrow_left</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="py-32 bg-surface overflow-hidden">
+        <div
+          class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center"
+        >
+          <div class="relative reveal">
+            <div class="grid grid-cols-2 gap-6">
+              <div class="space-y-6 pt-12">
+                <img
+                  src="astss/images/maa.avif"
+                  class="rounded-[2rem] shadow-xl hover:scale-105 transition-transform"
+                />
+                <div
+                  class="architectural-gradient p-8 rounded-[2rem] text-white"
+                >
+                  <p class="text-4xl font-black mb-2">١٠+</p>
+                  <p class="text-sm opacity-80 uppercase tracking-widest">
+                    سنوات من التميز
+                  </p>
+                </div>
+              </div>
+              <div class="space-y-6">
+                <div class="bg-accent p-8 rounded-[2rem] text-primary">
+                  <span class="material-symbols-outlined text-4xl mb-2"
+                    >groups</span
+                  >
+                  <p class="font-bold">فريق من الخبراء الدوليين</p>
+                </div>
+                <img
+                  src="astss/images/photo-1552664730-d307ca884978.avif"
+                  class="rounded-[2rem] shadow-xl hover:scale-105 transition-transform"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal" style="transition-delay: 200ms">
+            <h2x
+              class="text-sm font-black text-secondary uppercase tracking-[0.3em] mb-4"
+            >
+              من نحن
+            </h2x>
+            <h3
+              class="text-4xl lg:text-5xl font-extrabold text-primary mb-8 leading-tight"
+            >
+              نحن لا نقدم مجرد نصائح، بل نبني مستقبلاً مستداماً.
+            </h3>
+            <p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+              بدأت رحلة Bright Path سوليوشنز برؤية واضحة: سد الفجوة بين الأهداف
+              الاستراتيجية والتنفيذ العملي. نحن نؤمن بأن كل شركة تمتلك إمكانيات
+              غير مستغلة، ودورنا هو إطلاق هذه الإمكانيات من خلال منهجيات علمية
+              وخبرات ميدانية واسعة.
+            </p>
+            <ul class="space-y-4 mb-10">
+              <li class="flex items-center gap-4 text-primary font-bold">
+                <span
+                  class="material-symbols-outlined text-secondary font-black"
+                  >check_circle</span
+                >
+                نهج مخصص لكل عميل بما يتناسب مع احتياجاته الفريدة.
+              </li>
+              <li class="flex items-center gap-4 text-primary font-bold">
+                <span
+                  class="material-symbols-outlined text-secondary font-black"
+                  >check_circle</span
+                >
+                التركيز على النتائج القابلة للقياس والنمو طويل الأمد.
+              </li>
+              <li class="flex items-center gap-4 text-primary font-bold">
+                <span
+                  class="material-symbols-outlined text-secondary font-black"
+                  >check_circle</span
+                >
+                الالتزام بأعلى معايير الأخلاقيات المهنية والشفافية.
+              </li>
+            </ul>
+            <a
+              href="#contact"
+              class="inline-flex items-center gap-4 font-bold text-primary group"
+            >
+              <span
+                class="w-12 h-12 rounded-full border-2 border-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all"
+              >
+                <span class="material-symbols-outlined">arrow_left</span>
+              </span>
+              تعرف على فريق القيادة
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+          <div
+            class="architectural-gradient rounded-[3rem] p-8 lg:p-20 text-white relative overflow-hidden reveal"
+          >
+            <div
+              class="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-[100px] -mr-48 -mt-48"
+            ></div>
+            <div
+              class="absolute bottom-0 left-0 w-96 h-96 bg-secondary/20 rounded-full blur-[100px] -ml-48 -mb-48"
+            ></div>
+
+            <div
+              class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center"
+            >
+              <div>
+                <h2
+                  class="text-4xl lg:text-5xl font-extrabold mb-8 leading-tight"
+                >
+                  هل أنت مستعد لتغيير مسار أعمالك؟
+                </h2>
+                <p class="text-white/70 text-lg mb-12 leading-relaxed">
+                  احجز استشارة أولية مجانية لمدة ٣٠ دقيقة مع أحد خبرائنا. سنناقش
+                  تحدياتك الحالية وكيف يمكننا مساعدتك في تحقيق أهدافك.
+                </p>
+                <div class="space-y-6">
+                  <div class="flex items-center gap-6">
+                    <div
+                      class="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center"
+                    >
+                      <span class="material-symbols-outlined">mail</span>
+                    </div>
+                    <div>
+                      <p class="text-sm text-white/50">تواصل معنا عبر البريد</p>
+                      <!-- اكتب البريد الإلكتروني هنا ⬇⬇⬇⬇⬇⬇⬇ -->
+                      <a
+                        href="mailto:info@brightpath.com"
+                        class="font-bold text-lg"
+                        >info@brightpath.com</a
+                      >
+                      <!-- ********************** -->
+                    </div>
+                  </div>
+                  <div class="flex items-center gap-6">
+                    <div
+                      class="w-12 h-12 bg-white/10 rounded-2xl flex items-center justify-center"
+                    >
+                      <span class="material-symbols-outlined">call</span>
+                    </div>
+                    <div>
+                      <p class="text-sm text-white/50">اتصل بنا مباشرة</p>
+                      <!-- تحت هنا هتكتب رقمك هنا ⬇⬇⬇⬇⬇⬇⬇ -->
+                      <a href="tel:+201234567891" class="font-bold text-lg"
+                        >01023******</a
+                      >
+                      <!-- ********************** -->
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-white rounded-[2rem] p-10 text-primary shadow-2xl">
+                <form id="contact-form" class="space-y-6">
+                  <div>
+                    <label class="block text-sm font-bold mb-2"
+                      >الاسم الكامل</label
+                    >
+                    <input
+                      type="text"
+                      class="w-full px-5 py-4 rounded-xl bg-surface border-transparent focus:border-secondary focus:ring-0 transition-all outline-none"
+                      placeholder="أدخل اسمك هنا"
+                    />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-bold mb-2"
+                      >البريد الإلكتروني</label
+                    >
+                    <input
+                      type="email"
+                      class="w-full px-5 py-4 rounded-xl bg-surface border-transparent focus:border-secondary focus:ring-0 transition-all outline-none"
+                      placeholder="name@company.com"
+                    />
+                  </div>
+                  <div>
+                    <label class="block text-sm font-bold mb-2"
+                      >كيف يمكننا مساعدتك؟</label
+                    >
+                    <textarea
+                      class="w-full px-5 py-4 rounded-xl bg-surface border-transparent focus:border-secondary focus:ring-0 transition-all outline-none h-32"
+                      placeholder="اشرح لنا تحدياتك باختصار"
+                    ></textarea>
+                  </div>
+                  <button
+                    type="submit"
+                    class="w-full architectural-gradient text-white py-5 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl transition-all"
+                  >
+                    إرسال الرسالة
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary pt-24 pb-12 text-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 pb-20 border-b border-white/10"
+        >
+          <div class="col-span-1 lg:col-span-1">
+            <div class="flex items-center gap-2 mb-8">
+              <div
+                class="w-8 h-8 bg-white/10 rounded flex items-center justify-center"
+              >
+                <img src="astss/images/rC3OB (2).jpg" alt="" />
+              </div>
+              <span class="text-xl font-extrabold">Bright Path</span>
+            </div>
+            <p class="text-white/50 leading-relaxed">
+              نحن هنا لمساعدة الشركات على الازدهار في عالم دائم التغير من خلال
+              الوضوح الاستراتيجي والابتكار المستمر.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="font-bold text-lg mb-8">روابط سريعة</h4>
+            <ul class="space-y-4 text-white/50">
+              <li>
+                <a href="#home" class="hover:text-accent transition-colors"
+                  >الرئيسية</a
+                >
+              </li>
+              <li>
+                <a href="#services" class="hover:text-accent transition-colors"
+                  >خدماتنا</a
+                >
+              </li>
+              <li>
+                <a href="#about" class="hover:text-accent transition-colors"
+                  >من نحن</a
+                >
+              </li>
+              <li>
+                <a href="#contact" class="hover:text-accent transition-colors"
+                  >تواصل معنا</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-bold text-lg mb-8">خدماتنا</h4>
+            <ul class="space-y-4 text-white/50">
+              <li>
+                <a href="#" class="hover:text-accent transition-colors"
+                  >التخطيط الاستراتيجي</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-accent transition-colors"
+                  >إدارة التغيير</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-accent transition-colors"
+                  >تحسين الأداء</a
+                >
+              </li>
+              <li>
+                <a href="#" class="hover:text-accent transition-colors"
+                  >حوكمة الشركات</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="font-bold text-lg mb-8">اشترك في نشرتنا</h4>
+            <p class="text-white/50 text-sm mb-6">
+              احصل على أحدث الرؤى الاستراتيجية مباشرة في بريدك.
+            </p>
+            <div class="relative">
+              <input
+                type="email"
+                placeholder="بريدك الإلكتروني"
+                class="w-full bg-white/5 border border-white/10 rounded-xl px-5 py-4 focus:outline-none focus:border-secondary"
+              />
+              <button
+                class="absolute left-2 top-2 bottom-2 bg-secondary px-4 rounded-lg hover:bg-secondary-light transition-colors"
+              >
+                <span class="material-symbols-outlined">send</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="pt-12 flex flex-col md:flex-row justify-between items-center gap-8 text-white/40 text-sm"
+        >
+          <p>© 2026 Bright Path Solutions. جميع الحقوق محفوظة.</p>
+          <p>© Designed by developer Mahmoud Zeidan</p>
+          <div class="flex gap-8">
+            <a href="#" class="hover:text-white transition-colors"
+              >سياسة الخصوصية</a
+            >
+            <a href="#" class="hover:text-white transition-colors"
+              >شروط الاستخدام</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha512-PKAv2x7kLSu5c69O8i8Okr5Pkq9SSM6QUPluMZhp5tyDSK9GPLJvYiZI8QwI5x1Rqp/yLHzEN7FhHN0UJkXgCg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
